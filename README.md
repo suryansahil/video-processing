@@ -120,7 +120,7 @@ python process.py
 
 ### 8. Job Lifecycle Management
 - Current states:
-  - PENDING → PROCESSING → SUCCESS / FAILED
+  - SUCCESS / FAILED
 
 **Improvements:**
 - Add:
