@@ -213,8 +213,6 @@ if __name__ == "__main__":
     files= list_s3_file("be-challenge")
     init_db()
     model = Anonymize()
-    f=0
-    end=0
     files = [
         f for f in files
         if not f.endswith("/") and is_video_file(f)
@@ -224,6 +222,3 @@ if __name__ == "__main__":
     for file in files:
         logger.info(f"[{file}] Processing started")
         run_pipeline(file,model)
-        if f==end:
-            break
-        f+=1
