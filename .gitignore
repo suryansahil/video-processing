@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+.env/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.db
+*.mp4
+.vscode/
+*.log
